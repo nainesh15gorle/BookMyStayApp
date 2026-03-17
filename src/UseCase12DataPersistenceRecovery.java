@@ -86,7 +86,6 @@ public class UseCase12DataPersistenceRecovery {
         // Step 1: Load previous state (Recovery)
         BookingSystem system = PersistenceService.load();
 
-        // Step 2: Perform operations
         system.bookRoom("B1", "single");
         system.bookRoom("B2", "double");
 
